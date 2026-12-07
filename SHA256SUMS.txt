@@ -1,1 +1,1 @@
-443b7ba39f5788793c515a955e87b1fe47f16bab469ca4fd6e94b7ca8908a47f  IconDancer-1.1.2-macOS-universal.dmg
+b2aedb250f732f929da9953fb7868b3a8f257a7237ea3d57df9a3de2d270767a  IconDancer-1.1.3-macOS-universal.dmg
